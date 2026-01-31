@@ -3,6 +3,10 @@ name: KMMBridge-Debug
 on:
   workflow_dispatch:
 
+permissions:
+  contents: write      # required for the reusable workflow
+  packages: write      # required for the reusable workflow
+  
 jobs:
   call-publish:
     uses: ./.github/workflows/Base-Publish.yml
